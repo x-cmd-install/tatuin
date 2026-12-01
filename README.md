@@ -36,7 +36,7 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 145 · **Forks**: 4 · **Open issues**: 125 · **Contributors**: 4
+- **Stars**: 146 · **Forks**: 4 · **Open issues**: 125 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 13 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-01 | 0 | 27 | 0 | 1 | 0 | 29 |
-| 90d | 2026-09-01 | 1 | 39 | 0 | 2 | 0 | 55 |
-| last180d | 2026-06-03 | 1 | 75 | 0 | 2 | 0 | 97 |
-| 360d | 2025-12-05 | 3 | 157 | 0 | 12 | 1 | 271 |
-| last720d | 2024-12-10 | 44 | 376 | 0 | 107 | 18 | 1723 |
+| 30d | 2026-11-01 | 0 | 13 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-02 | 0 | 25 | 0 | 1 | 0 | 29 |
+| 90d | 2026-09-02 | 1 | 39 | 0 | 2 | 0 | 55 |
+| last180d | 2026-06-04 | 1 | 75 | 0 | 2 | 0 | 97 |
+| 360d | 2025-12-06 | 3 | 157 | 0 | 12 | 1 | 271 |
+| last720d | 2024-12-11 | 44 | 376 | 0 | 107 | 18 | 1723 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for tatuin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:53:38Z._
