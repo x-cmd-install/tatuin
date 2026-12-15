@@ -46,12 +46,12 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 15 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-15 | 0 | 28 | 0 | 0 | 0 | 29 |
-| 90d | 2026-09-15 | 1 | 39 | 0 | 2 | 0 | 47 |
-| last180d | 2026-06-17 | 1 | 80 | 0 | 2 | 0 | 97 |
-| 360d | 2025-12-19 | 2 | 158 | 0 | 10 | 1 | 255 |
-| last720d | 2024-12-24 | 44 | 383 | 0 | 107 | 18 | 1737 |
+| 30d | 2026-11-15 | 0 | 15 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-16 | 0 | 26 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-16 | 1 | 38 | 0 | 1 | 0 | 47 |
+| last180d | 2026-06-18 | 1 | 80 | 0 | 2 | 0 | 97 |
+| 360d | 2025-12-20 | 2 | 158 | 0 | 10 | 1 | 255 |
+| last720d | 2024-12-25 | 44 | 383 | 0 | 107 | 18 | 1737 |
 
 ## Release assets
 
@@ -84,10 +84,6 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 | [tatuin-Windows-msvc-x86_64.zip](https://github.com/panter-dsd/tatuin/releases/download/v0.27.0/tatuin-Windows-msvc-x86_64.zip) | 4.6 MiB | `native/win/x64` |
 | [tatuin-Windows-msvc-x86_64.zip.sha256](https://github.com/panter-dsd/tatuin/releases/download/v0.27.0/tatuin-Windows-msvc-x86_64.zip.sha256) | 97 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/tatuin). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for tatuin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tatuin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +93,4 @@ Install metadata for tatuin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:41:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:57:42Z._
