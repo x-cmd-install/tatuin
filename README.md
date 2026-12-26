@@ -46,12 +46,12 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 17 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-26 | 0 | 28 | 0 | 0 | 0 | 32 |
-| 90d | 2026-09-26 | 0 | 41 | 0 | 1 | 0 | 49 |
-| last180d | 2026-06-28 | 1 | 80 | 0 | 2 | 0 | 99 |
-| 360d | 2025-12-30 | 2 | 161 | 0 | 10 | 0 | 256 |
-| last720d | 2025-01-04 | 44 | 389 | 0 | 107 | 18 | 1749 |
+| 30d | 2026-11-26 | 0 | 17 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-27 | 0 | 28 | 0 | 0 | 0 | 32 |
+| 90d | 2026-09-27 | 0 | 41 | 0 | 1 | 0 | 49 |
+| last180d | 2026-06-29 | 1 | 80 | 0 | 2 | 0 | 99 |
+| 360d | 2025-12-31 | 2 | 161 | 0 | 10 | 0 | 256 |
+| last720d | 2025-01-05 | 44 | 389 | 0 | 107 | 18 | 1749 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for tatuin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:28:22Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:14:49Z._
