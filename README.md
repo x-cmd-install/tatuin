@@ -31,7 +31,7 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.27.0` (2026-09-16)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 26
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **18,743** lines of code across **109** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 389 · **Open PRs**: 0 · **Closed issues**: 107 · **Open issues**: 18 · **Commits**: 1749
+- **Releases**: 44 · **Merged PRs**: 390 · **Open PRs**: 0 · **Closed issues**: 107 · **Open issues**: 18 · **Commits**: 1751
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 14 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-28 | 0 | 28 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-28 | 0 | 40 | 0 | 1 | 0 | 44 |
-| last180d | 2026-06-30 | 1 | 80 | 0 | 2 | 0 | 95 |
-| 360d | 2026-01-01 | 2 | 161 | 0 | 10 | 0 | 251 |
-| last720d | 2025-01-06 | 44 | 389 | 0 | 107 | 18 | 1749 |
+| 30d | 2026-11-28 | 0 | 15 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-29 | 0 | 29 | 0 | 0 | 0 | 28 |
+| 90d | 2026-09-29 | 0 | 41 | 0 | 1 | 0 | 45 |
+| last180d | 2026-07-01 | 1 | 81 | 0 | 2 | 0 | 96 |
+| 360d | 2026-01-02 | 2 | 159 | 0 | 10 | 0 | 252 |
+| last720d | 2025-01-07 | 44 | 390 | 0 | 107 | 18 | 1751 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for tatuin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:00:48Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:58:36Z._
